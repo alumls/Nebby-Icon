@@ -1,6 +1,6 @@
 # Nebby Icon
 
-<table align="left" width="120">
+<table align="left">
   <tr>
     <td align="center">
       <img src="a26-filled-preview.png" alt="a26-filled-preview" width="170" />
@@ -9,6 +9,7 @@
     </td>
   </tr>
 </table>
+<br clear="all" />
 
 1. a26比a24粗20%，a27比a24粗30%
 
